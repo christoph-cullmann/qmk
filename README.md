@@ -61,12 +61,6 @@ Aurora Sweep
 repeat 2 qmk flash -kb splitkb/aurora/sweep/rev1 -km cullmann
 ```
 
-Corne
-
-```zsh
-repeat 2 qmk flash -kb crkbd/rev1 -km cullmann
-```
-
 Planck
 
 ```zsh
