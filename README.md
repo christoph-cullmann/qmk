@@ -51,20 +51,20 @@ To use my keymaps, one can do:
 Ferris Sweep
 
 ```zsh
-qmk flash -kb ferris/sweep -km cullmann
-qmk flash -kb ferris/sweep -km cullmann -e CONVERT_TO=helios
+repeat 2 qmk flash -kb ferris/sweep -km cullmann
+repeat 2 qmk flash -kb ferris/sweep -km cullmann -e CONVERT_TO=helios
 ```
 
 Aurora Sweep
 
 ```zsh
-qmk flash -kb splitkb/aurora/sweep/rev1 -km cullmann
+repeat 2 qmk flash -kb splitkb/aurora/sweep/rev1 -km cullmann
 ```
 
 Corne
 
 ```zsh
-qmk flash -kb crkbd/rev1 -km cullmann
+repeat 2 qmk flash -kb crkbd/rev1 -km cullmann
 ```
 
 Planck
