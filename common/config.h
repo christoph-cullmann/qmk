@@ -8,6 +8,10 @@
 // try to get NKRO on per default
 #define NKRO_DEFAULT_ON true
 
+// Unfortunately, some applications drop or misorder fast key events. This is a
+// partial fix to slow down the rate at which macros are sent.
+#define TAP_CODE_DELAY 5
+
 // got hit by key chatter with older switches
 // better safe than sorry
 #define DEBOUNCE 10
@@ -16,7 +20,7 @@
 // https://github.com/getreuer/qmk-keymap/blob/main/config_getreuer.h
 #define CHORDAL_HOLD
 #define PERMISSIVE_HOLD
-#define TAPPING_TERM 240
+#define TAPPING_TERM 220
 #define FLOW_TAP_TERM 100
 #define QUICK_TAP_TERM 0
 #define SPECULATIVE_HOLD_ONE_KEY

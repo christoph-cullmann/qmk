@@ -14,7 +14,7 @@ REPEAT_KEY_ENABLE = yes
 LTO_ENABLE = yes
 
 # debounce per key, I use keyboards with not that many keys :)
-DEBOUNCE_TYPE=sym_defer_pk
+DEBOUNCE_TYPE = sym_defer_pk
 
 # disable some stuff we don't need
 COMBO_ENABLE = no
