@@ -26,9 +26,9 @@ enum my_tap_hold {
     CC_I = LALT_T(KC_I),
     CC_U = RALT_T(KC_U),
 
-    CC_SYM = LT(_SYM, KC_E),
+    CC_SYM = LT(_SYM, KC_SPC),
     CC_NUM = LT(_NUM, KC_SPC),
-    CC_NAV = LT(_NAV, KC_SPC),
+    CC_NAV = LT(_NAV, KC_E),
     CC_FUN = LT(_FUN, KC_SPC)
 };
 
