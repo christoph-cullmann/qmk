@@ -14,20 +14,20 @@ enum my_layers {
 
 // keys with tap hold functions
 enum my_tap_hold {
-    CC_N = RALT_T(KC_N),
-    CC_S = LALT_T(KC_S),
-    CC_H = LCTL_T(KC_H),
+    CC_C = RALT_T(KC_C),
+    CC_R = LALT_T(KC_R),
+    CC_S = LCTL_T(KC_S),
     CC_T = LSFT_T(KC_T),
     CC_M = LGUI_T(KC_M),
 
-    CC_Y = RGUI_T(KC_Y),
-    CC_C = RSFT_T(KC_C),
+    CC_P = RGUI_T(KC_P),
+    CC_N = RSFT_T(KC_N),
     CC_A = RCTL_T(KC_A),
-    CC_E = LALT_T(KC_E),
-    CC_I = RALT_T(KC_I),
+    CC_I = LALT_T(KC_I),
+    CC_U = RALT_T(KC_U),
 
-    CC_SYM = LT(_SYM, KC_SPC),
-    CC_NUM = LT(_NUM, KC_R),
+    CC_SYM = LT(_SYM, KC_E),
+    CC_NUM = LT(_NUM, KC_SPC),
     CC_NAV = LT(_NAV, KC_SPC),
     CC_FUN = LT(_FUN, KC_SPC)
 };
@@ -36,9 +36,9 @@ enum my_tap_hold {
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
 [_DEF] = LAYOUT(
-    KC_B,    KC_F,    KC_L,    KC_K,    KC_Q,    KC_P,    KC_G,    KC_O,    KC_U,    KC_DOT,
-    CC_N,    CC_S,    CC_H,    CC_T,    CC_M,    CC_Y,    CC_C,    CC_A,    CC_E,    CC_I,
-    KC_X,    KC_V,    KC_J,    KC_D,    KC_Z,    KC_QUOT, KC_W,    KC_SCLN, KC_SLSH, KC_COMM,
+    KC_V,    KC_L,    KC_Y,    KC_W,    KC_J,    KC_Q,    KC_F,    KC_O,    KC_DOT,  KC_SCLN,
+    CC_C,    CC_R,    CC_S,    CC_T,    CC_M,    CC_P,    CC_N,    CC_A,    CC_I,    CC_U,
+    KC_Z,    KC_X,    KC_G,    KC_D,    KC_K,    KC_B,    KC_H,    KC_QUOT, KC_COMM, KC_SLSH,
                                CC_SYM,  CC_NUM,  CC_NAV,  CC_FUN
 ),
 
@@ -80,16 +80,16 @@ uint16_t get_flow_tap_term(uint16_t keycode, keyrecord_t* record,
       (get_mods() & (MOD_MASK_CG | MOD_BIT_LALT)) == 0) {
     switch (keycode) {
         // home row
-        case CC_N:
+        case CC_C:
+        case CC_R:
         case CC_S:
-        case CC_H:
         case CC_T:
         case CC_M:
-        case CC_Y:
-        case CC_C:
+        case CC_P:
+        case CC_N:
         case CC_A:
-        case CC_E:
         case CC_I:
+        case CC_U:
             return FLOW_TAP_TERM;
 
         default:

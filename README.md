@@ -1,32 +1,20 @@
 # Christoph Cullmann's Layout
 
-Layout with 34 keys based on Miryoku, using Night as base layer:
+Layout with 34 keys based on Miryoku, using Finch as base layer:
 
 ```
-night
-  b f l k q  p g o u .
-  n s h t m  y c a e i
-  x v j d z  ' w ; / ,
-      ▲ r    □ ▼
+Finch
+  v l y w j  q f o , ;
+  c r s t m  p n a i u
+  z x g d k  b h ' . /
+        ▲ ␣  e ▼
 
-□ = space
 ▲ = repeat key
 ▼ = alternate repeat key
-
-SHAI:
-  Alt: 34.36%
-  Rol: 42.94%   (In/Out: 22.30% | 20.64%)
-  One:  1.97%   (In/Out:  0.58% |  1.38%)
-  Rtl: 44.90%   (In/Out: 22.88% | 22.02%)
-  Red:  3.01%   (Bad:     0.09%)
-
-  SFB: 0.58%
-  SFS: 4.42%    (Red/Alt: 0.78% | 3.64%)
-
-  LH/RH: 49.16% | 50.84%
 ```
 
-https://www.valorance.org/night/
+https://reeve.garden/keyboards/keyboard/akl/2026/09/20/finch.html
+https://akl.gg/#.gQC6MDFNMkNaQUdQTkVTSENEV0VTNUVFVkNCMFg
 
 # How to use
 
