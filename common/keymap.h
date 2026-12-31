@@ -29,7 +29,7 @@ enum my_tap_hold {
     CC_SYM = LT(_SYM, KC_SPC),
     CC_NUM = LT(_NUM, KC_SPC),
     CC_NAV = LT(_NAV, KC_E),
-    CC_FUN = LT(_FUN, KC_SPC)
+    CC_FUN = LT(_FUN, KC_E)
 };
 
 // our keymap
@@ -111,69 +111,4 @@ void keyboard_post_init_user(void) {
     // per-key
     rgb_matrix_mode_noeeprom(RGB_MATRIX_DEFAULT_MODE);
 #endif
-}
-
-// alternate repeat key
-// see https://docs.qmk.fm/features/repeat_key#defining-alternate-keys
-uint16_t get_alt_repeat_key_keycode_user(uint16_t keycode, uint8_t mods) {
-    const bool shifted = (mods & MOD_MASK_SHIFT);  // Was Shift held?
-    switch (keycode) {
-        // convert: TAB => SHIFT-TAB and vice versa (indent vs. unindent)
-        case KC_TAB:
-            return shifted ? KC_TAB : S(KC_TAB);
-
-        // convert: < => > and vive versa
-        case KC_COMM:
-            if (shifted)
-              return S(KC_DOT);
-            break;
-
-        case KC_DOT:
-            if (shifted)
-              return S(KC_COMM);
-            break;
-
-        default:
-            break;
-    }
-
-    // use default alternate result
-    return KC_TRNS;
-}
-
-// make repeat key work with layer switching
-// https://getreuer.info/posts/keyboards/faqs/index.html#layer-tap-repeat-key
-bool remember_last_key_user(uint16_t keycode, keyrecord_t* record,
-                            uint8_t* remembered_mods) {
-  if (keycode == CC_SYM) { return false; }
-  if (keycode == CC_FUN) { return false; }
-  return true;
-}
-
-// make repeat key work with layer switching
-// https://getreuer.info/posts/keyboards/faqs/index.html#layer-tap-repeat-key
-bool process_record_user(uint16_t keycode, keyrecord_t* record) {
-  switch (keycode) {
-    // SYM layer on hold, Repeat Key on tap.
-    case CC_SYM:
-      if (record->tap.count) {
-        repeat_key_invoke(&record->event);
-        return false;
-      }
-      break;
-
-    // FUN layer on hold, Alternate Repeat Key on tap
-    case CC_FUN:
-      if (record->tap.count) {
-        alt_repeat_key_invoke(&record->event);
-        return false;
-      }
-      break;
-
-    default:
-      break;
-  }
-
-  // keep defaults on
-  return true;
 }

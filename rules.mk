@@ -6,10 +6,6 @@ NKRO_ENABLE = yes
 # https://docs.qmk.fm/features/caps_word
 CAPS_WORD_ENABLE = yes
 
-# we use repeat and alternate repeat keys
-# https://docs.qmk.fm/features/repeat_key
-REPEAT_KEY_ENABLE = yes
-
 # optimize size
 LTO_ENABLE = yes
 
@@ -24,6 +20,7 @@ EXTRAKEY_ENABLE = no
 GRAVE_ESC_ENABLE = no
 MAGIC_ENABLE = no
 MOUSEKEY_ENABLE = no
+REPEAT_KEY_ENABLE = no
 SPACE_CADET_ENABLE = no
 SWAP_HANDS_ENABLE = no
 UNICODE_ENABLE = no
