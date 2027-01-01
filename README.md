@@ -10,8 +10,8 @@ Finch
           ␣  e
 ```
 
-https://reeve.garden/keyboards/keyboard/akl/2026/09/20/finch.html
-https://akl.gg/#.gQC6MDFNMkNaQUdQTkVTSENEV0VTNUVFVkNCMFg
+- https://reeve.garden/keyboards/keyboard/akl/2026/09/20/finch.html
+- https://akl.gg/#.gQC6MDFNMkNaQUdQTkVTSENEV0VTNUVFVkNCMFg
 
 # How to use
 
