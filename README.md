@@ -4,10 +4,10 @@ Layout with 34 keys based on Miryoku, using Finch as base layer:
 
 ```
 Finch
-  v l y w j  q f o , ;
+  v l y w j  q f o . ;
   c r s t m  p n a i u
-  z x g d k  b h ' . /
-        ␣ ␣  e e
+  z x g d k  b h ' , /
+          ␣  e
 ```
 
 https://reeve.garden/keyboards/keyboard/akl/2026/09/20/finch.html
